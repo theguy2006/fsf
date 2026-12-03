@@ -37,8 +37,17 @@ h1 {
 
 .nomes {
     font-family: var(--fontes-nomes);
-    font-weight: bold;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #c9a34e;
+    letter-spacing: 0.5px;
     padding-bottom: 10px;
+    line-height: 1.4;
+    transition: color 0.3s ease;
+}
+
+.nomes:hover {
+    color: #e8c878;
 }
 
 .res {
