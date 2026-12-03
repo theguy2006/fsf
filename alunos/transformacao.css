@@ -1,10 +1,21 @@
-
-@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&display=swap');
 
+:root {
+    --fonte-principal: "Oswald", sans-serif;
 
-:root{
-    --fonte-principal:"Oswald", sans-serif;
+    --dourado: #c9a34e;
+    --dourado-claro: #e5c477;
+    --dourado-escuro: #a88436;
+
+    --fundo: #080808;
+    --fundo-card: #111111;
+    --fundo-secundario: #101010;
+
+    --branco: #f5f5f5;
+    --cinza: #999999;
+    --borda: #292929;
 }
 
 * {
@@ -14,67 +25,140 @@
 }
 
 body {
-    background: rgb(49, 49, 49);
-    color: #f1f1f1;
+    background: var(--fundo);
+    color: var(--branco);
     font-family: 'Raleway', sans-serif;
 }
-body p{
+
+body p {
     font-size: 20px;
 }
+
+/* ==================================
+   CABEÇALHO PRINCIPAL
+================================== */
+
 .cabecalho {
-    min-height: 120px;
-    padding: 15px 5%;
-    background: linear-gradient(
-        120deg,
-        #6b4b00,
-        #b8860b,
-        #d4a900,
-        #8b6508
-    );
+    height: 95px;
+    min-height: 95px;
+    padding: 0 8%;
 
     display: flex;
     align-items: center;
     justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 20px;
-    box-shadow: 0 3px 10px rgba(0,0,0,.4);
-    
+    flex-wrap: nowrap;
+
+    background: #080808;
+    border-bottom: 1px solid #252525;
+
+    position: relative;
+    z-index: 10;
 }
 
+/* LOGOTIPO */
+
 .cabecalho img {
-    width: 130px;
+    display: block;
+    width: 95px;
+    height: 85px;
+    object-fit: contain;
 }
+
+/* MENU DE NAVEGAÇÃO */
 
 .cabecalho nav {
     display: flex;
-    flex-wrap: wrap;
-    gap: 25px;
+    align-items: center;
+    gap: 32px;
 }
 
 .cabecalho nav a {
+    font-family: 'Montserrat', sans-serif;
     text-decoration: none;
-    color: black;
-    font-weight: 800;
-    transition: .3s;
+    color: #bdbdbd;
+    font-size: 12px;
+    font-weight: 600;
+
+    transition: .3s ease;
 }
 
-.cabecalho nav a:hover {
-    color: white;
-}
-.res{
-    text-align: center;
+.cabecalho nav a:hover,
+.cabecalho nav a.ativo {
     color: var(--dourado);
-    font-size: 30px;
-    padding: 10px;
-}
-.pagina-transformacao {
-    width: 100%;
-    max-width: 1200px;
-    margin: auto;
-    padding: 80px 30px;
 }
 
-/* CABEÇALHO */
+/* BOTÃO COMEÇAR AGORA */
+
+.header-btn {
+    font-family: 'Montserrat', sans-serif;
+    text-decoration: none;
+
+    border: 1px solid var(--dourado);
+    padding: 13px 20px;
+
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: var(--dourado);
+
+    transition: .3s ease;
+}
+
+.header-btn:hover {
+    background: var(--dourado);
+    color: #080808;
+}
+
+/* RESPONSIVIDADE DO CABEÇALHO */
+
+@media (max-width: 1000px) {
+
+    .cabecalho {
+        padding: 0 5%;
+    }
+
+    .cabecalho nav {
+        gap: 15px;
+    }
+
+    .cabecalho nav a {
+        font-size: 10px;
+    }
+
+    .header-btn {
+        display: none;
+    }
+}
+
+@media (max-width: 700px) {
+
+    .cabecalho {
+        height: auto;
+        min-height: auto;
+        padding: 15px 5%;
+
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .cabecalho img {
+        width: 80px;
+        height: 65px;
+    }
+
+    .cabecalho nav {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px 20px;
+    }
+
+    .cabecalho nav a {
+        font-size: 10px;
+    }
+}
+
+/* CABEÇALHO DO ARTIGO */
 
 .cabecalho-artigo {
     max-width: 850px;
@@ -82,13 +166,14 @@ body p{
 }
 
 .categoria {
-    color: #d4ad55;
+    color: var(--dourado);
     font-size: 16px;
     font-weight: 800;
     letter-spacing: 4px;
 }
 
 .cabecalho-artigo h1 {
+    color: var(--branco);
     font-size: clamp(38px, 6vw, 68px);
     font-weight: 900;
     line-height: 1.1;
@@ -108,10 +193,13 @@ body p{
     justify-content: space-between;
     flex-wrap: wrap;
     gap: 15px;
-    border-top: 1px solid #555;
+
+    border-top: 1px solid var(--borda);
+
     margin-top: 35px;
     padding-top: 20px;
-    color: #aaa;
+
+    color: var(--cinza);
     font-size: 11px;
     letter-spacing: 2px;
 }
@@ -125,94 +213,101 @@ body p{
     margin-bottom: 70px;
 }
 
-
 .imagem-principal img {
     width: 100%;
     height: 100%;
     object-fit: contain;
 }
+
+/* ZOOM DAS IMAGENS */
+
 .zoomavel {
-  width: 200px;
-  cursor: pointer;
-  transition: transform 0.2s;
+    width: 200px;
+    cursor: pointer;
+    transition: transform .2s, filter .2s;
 }
 
-/* efeito ao passar o cursor */
 .zoomavel:hover {
-  filter: brightness(50%);
-  transition: 0.2s;
+    filter: brightness(50%);
 }
 
 #overlay {
-  position: fixed;
-  inset: 0;                         /* cobre a tela toda */
-  background: rgba(0, 0, 0, 0.85);  /* fundo escuro */
-  display: none;
-  justify-content: center;
-  align-items: center;
-  z-index: 1000;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, .95);
 
+    display: none;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 1000;
 }
 
 #overlay.ativo {
-  display: flex;
+    display: flex;
 }
 
 #imagem-grande {
-  max-width: 90%;
-  max-height: 90%;
-  border-radius: 8px;
-  animation: abrir 0.25s ease;
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 8px;
+    animation: abrir .25s ease;
 }
 
 @keyframes abrir {
-  from { transform: scale(0.7); opacity: 0; }
-  to   { transform: scale(1);   opacity: 1; }
+    from {
+        transform: scale(.7);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
 }
+
 .zoom-box {
-  position: relative;
-  display: block;          /* era inline-block */
-  width: 100%;            /* defina o tamanho que você quer */
-  max-width: 100%;
-  margin: 0 auto;          /* centraliza */
-  overflow: hidden;
-  border-radius: 8px;
+    position: relative;
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 8px;
 }
 
 .zoom-box img {
-  display: block;
-  width: 100%;
-  transition: transform 0.3s, filter 0.3s;
+    display: block;
+    width: 100%;
+    transition: transform .3s, filter .3s;
 }
 
-/* escurece um pouco a imagem no hover */
 .zoom-box:hover img {
-  filter: brightness(0.6);
+    filter: brightness(.6);
 }
 
-/* ícone da lupa no centro */
+/* ÍCONE DA LUPA */
+
 .zoom-box::after {
-  content: "zoom_in";                       /* nome do ícone */
-  font-family: "Material Symbols Outlined";
-  font-size: 56px;
-  color: #fff;
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%) scale(0.5);
-  opacity: 0;
-  transition: opacity 0.3s, transform 0.3s;
-  pointer-events: none;
+    content: "zoom_in";
+    font-family: "Material Symbols Outlined";
+    font-size: 56px;
+    color: var(--dourado-claro);
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%) scale(.5);
+    opacity: 0;
+
+    transition: opacity .3s, transform .3s;
+    pointer-events: none;
 }
 
 .zoom-box:hover::after {
-  opacity: 1;
-  transform: translate(-50%, -50%) scale(1);
-}
-
-.zoom-box:hover::after {
-  opacity: 1;
-  transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
 }
 
 /* CONTEÚDO */
@@ -222,7 +317,8 @@ body p{
     margin: auto;
 }
 
-.conteudo-artigo h2 {   
+.conteudo-artigo h2 {
+    color: var(--branco);
     font-size: 30px;
     font-weight: 800;
     margin-bottom: 25px;
@@ -240,7 +336,8 @@ body p{
 .resultados {
     margin-bottom: 70px;
 }
-.historia p{
+
+.historia p {
     font-size: 18px;
 }
 
@@ -257,6 +354,10 @@ body p{
     position: relative;
     height: 420px;
     overflow: hidden;
+
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    background: var(--fundo-card);
 }
 
 .foto img {
@@ -268,18 +369,21 @@ body p{
 
 .foto:hover img {
     transform: scale(1.04);
-    box-shadow: inset 0 0 40px #000;
 }
 
 .foto span {
     position: absolute;
     bottom: 20px;
     left: 20px;
-    background: #d4ad55;
-    color: #222;
+
+    background: var(--dourado);
+    color: var(--fundo);
+
     padding: 10px 20px;
     font-weight: 900;
     font-size: 12px;
+
+    border-radius: 4px;
 }
 
 /* IMAGEM SECUNDÁRIA */
@@ -289,6 +393,7 @@ body p{
     height: 450px;
     margin: 60px 0;
     overflow: hidden;
+    border-radius: 8px;
 }
 
 .imagem-secundaria img {
@@ -302,30 +407,272 @@ body p{
 .chamada-final {
     text-align: center;
     padding: 65px 25px;
-    border-top: 1px solid #555;
+    border-top: 1px solid var(--borda);
     margin-top: 70px;
 }
 
 .chamada-final h2 {
-    color: #d4ad55;
+    color: var(--dourado);
 }
 
 .chamada-final a {
     display: inline-block;
     padding: 17px 30px;
-    background: #292929;
-    color: var(--dourado);
+
+    background: var(--dourado);
+    color: var(--fundo);
+
     text-decoration: none;
     font-weight: 900;
     border-radius: 10px;
+
+    border: 1px solid var(--dourado);
     transition: .3s;
 }
 
 .chamada-final a:hover {
-    background: black;
-    color: white;
+    background: transparent;
+    color: var(--dourado);
+
     transform: translateY(-5px);
-    color: #d4a900;
+    box-shadow: 0 5px 25px rgba(201, 163, 78, .15);
+}
+
+/* NOMES */
+
+.names {
+    font-family: var(--fonte-principal);
+}
+
+p {
+    color: var(--branco);
+}
+
+/* RODAPÉ */
+
+.real {
+    background: var(--fundo-secundario);
+    padding: 25px;
+    text-align: center;
+    color: var(--cinza);
+    font-size: 13px;
+
+    border-top: 1px solid rgba(201, 163, 78, .25);
+}
+
+.image {
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.image img {
+    margin: 0 5px;
+    filter: invert(100%);
+    transition: .3s;
+}
+
+.image img:hover {
+    opacity: .7;
+}
+
+.c {
+    text-decoration: none;
+    padding: 10px;
+    font-weight: bold;
+    color: #d1d1d1;
+    font-size: 16px;
+    transition: .2s;
+}
+
+.c:hover {
+    font-size: 18px;
+    color: var(--dourado);
+}/* RODAPÉ */
+
+.real {
+    position: relative;
+    padding: 55px 10% 30px;
+    text-align: center;
+
+    background: radial-gradient(
+        ellipse at top,
+        #19150d,
+        var(--fundo) 60%
+    );
+
+    border-top: 1px solid #252525;
+}
+
+/* DETALHE DOURADO */
+
+.real::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 180px;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        var(--dourado),
+        transparent
+    );
+}
+
+/* LOGOTIPO */
+
+.rodape-logo img {
+    display: block;
+    width: 110px;
+    height: 95px;
+    object-fit: contain;
+    margin: 0 auto 30px;
+}
+
+/* REDES SOCIAIS */
+
+.real .image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 18px;
+    margin-bottom: 35px;
+}
+
+.real .image a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 48px;
+    height: 48px;
+
+    background: var(--fundo-card);
+    border: 1px solid #333;
+    border-radius: 50%;
+
+    transition: .3s ease;
+}
+
+.real .image img {
+    display: block;
+    width: 23px;
+    height: 23px;
+
+    object-fit: contain;
+    filter: invert(100%);
+
+    margin: 0;
+    opacity: 1;
+
+    transition: .3s ease;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+
+.real .image a:hover {
+    background: var(--dourado);
+    border-color: var(--dourado);
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 5px 20px rgba(201, 163, 78, .2);
+}
+
+.real .image a:hover img {
+    filter: brightness(0);
+}
+
+/* LINKS DO RODAPÉ */
+
+.c {
+    display: inline-block;
+    position: relative;
+
+    color: #a5a5a5;
+    font-size: 12px;
+    font-weight: 600;
+
+    text-decoration: none;
+    padding: 8px 15px;
+
+    transition: .3s ease;
+}
+
+.c::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 0;
+    height: 1px;
+
+    background: var(--dourado);
+
+    transition: .3s ease;
+}
+
+.c:hover {
+    color: var(--dourado);
+}
+
+.c:hover::after {
+    width: calc(100% - 30px);
+}
+
+/* DIREITOS AUTORAIS */
+
+.real p {
+    color: var(--cinza);
+    font-size: 11px;
+    font-weight: 400;
+    line-height: 1.8;
+
+    margin-top: 25px;
+    padding-top: 25px;
+
+    border-top: 1px solid #252525;
+}
+
+/* RESPONSIVIDADE DO RODAPÉ */
+
+@media (max-width: 700px) {
+
+    .real {
+        padding: 40px 5% 25px;
+    }
+
+    .rodape-logo img {
+        width: 95px;
+        height: 80px;
+    }
+
+    .real .image {
+        gap: 15px;
+        margin-bottom: 25px;
+    }
+
+    .real .image a {
+        width: 44px;
+        height: 44px;
+    }
+
+    .c {
+        font-size: 11px;
+        padding: 8px 10px;
+    }
+
+    .real p {
+        font-size: 10px;
+    }
 }
 
 /* RESPONSIVIDADE */
@@ -355,37 +702,4 @@ body p{
     .conteudo-artigo h2 {
         font-size: 25px;
     }
-
-}
-.names{
-    font-family: var(--fonte-principal);
-}
-p{
-    color: white;
-}
-.real {
-  background: #222;
-  padding: 25px;
-  text-align: center;
-  color: #aaa;
-  font-size: 13px;
-}
-.image {
-  align-items: center;
-  margin-bottom: 40px;
-}
-.image img {
-  margin: 0 5px;
-  filter: invert(100%);}
-  .c{
-    text-decoration: none;
-  padding: 10px;
-  font-weight: bold;
-  color: rgb(209, 209, 209);
-  font-size: 16px;
-  }
-.c :hover{
-font-size: 18px;
-  color: white;
-  transition: 0.2s;
 }

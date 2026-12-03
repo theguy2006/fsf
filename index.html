@@ -1,202 +1,675 @@
 <!DOCTYPE html>
-<html lang="t-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Franco Studio Fitness</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="shortcut icon" href="imagens/Logo fitness FF dourado e branco.png" type="image/x-icon">
-</head>
-<body>
-        <header class="cabecalho">
 
-        <a href="página.html">
+    <title>Franco Studio Fitness | Transforme sua vida</title>
+
+    <meta name="description" content="Transforme seu corpo e sua qualidade de vida com o acompanhamento de Carlos Franco. Treinamento personalizado e resultados reais.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="shortcut icon"
+          href="imagens/Logo fitness FF dourado e branco.png"
+          type="image/x-icon">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <style>
+
+        /* ANIMAÇÃO DOS CARDS */
+
+        .scroll-imagem {
+            opacity: 0;
+            translate: 0 40px;
+
+            transition:
+                opacity 1s ease,
+                translate 1s ease,
+                transform .5s ease;
+        }
+
+        .scroll-imagem.scroll-visivel {
+            opacity: 1;
+            translate: 0 0;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            .scroll-imagem {
+                opacity: 1;
+                translate: none;
+                transition: none;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+
+    <header class="cabecalho">
+
+        <a href="página.html" class="logo">
+
             <img src="imagens/Logo fitness FF dourado e branco.png"
-                alt="Franco Studio Fitness">
+                 alt="Franco Studio Fitness">
+
         </a>
 
         <nav>
+
+            <a href="página.html" class="ativo">Início</a>
             <a href="sobre.html">Sobre</a>
-            <a href="pai.html">Quem é Carlos Franco</a>
+            <a href="pai.html">Carlos Franco</a>
             <a href="transformacoes.html">Transformações</a>
-            <a href="perguntas.html">Dúvidas frequentes</a>
+            <a href="perguntas.html">Dúvidas</a>
+
         </nav>
 
+        <a href="https://wa.me/558898437358"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="header-btn">
+
+            COMEÇAR AGORA
+
+        </a>
+
     </header>
-    <section class="hero">
 
-    <div class="hero-conteudo">
-        <p class="par">
-            Transforme<br>
-            Seu corpo,<br>
-            Mude sua vida.
-        </p>
 
-        <p class="text">
-            Se sinta melhor consigo mesmo e veja todas
-            <br>
-            as áreas de sua vida mudarem.
-            <strong>Está pronto para mudar?</strong>
-        </p>
+    <main>
 
-        <div class="botão">
-            <a href="fundamentos.html" class="btn">Comece aqui</a>
-        </div>
-    </div>
+        <!-- HERO -->
 
-    <div class="hero-imagem">
-        <img src="imagens/papai muito massa.jpeg" alt="Atleta treinando">
-    </div>
+        <section class="hero">
 
-</section>
-    <main id="pri">
-        <div>
-            <p class="info">+500</p>
-                <p class="sub">de alunos</p>
-        </div>
-        <div>
-            <p class="info">+25</p>
-                <p class="sub">anos de experiência</p>
-        </div>
-        
+            <div class="hero-conteudo">
+
+                <span class="subtitulo">
+                    FRANCO STUDIO FITNESS
+                </span>
+
+                <h1>
+                    SUA MELHOR<br>
+                    VERSÃO COMEÇA<br>
+                    <span>AQUI.</span>
+                </h1>
+
+                <p>
+                    Mais do que transformar seu corpo,
+                    transforme sua mentalidade, sua disciplina
+                    e sua qualidade de vida.
+                </p>
+
+                <div class="hero-botoes">
+
+                    <a href="fundamentos.html"
+                       class="btn-principal">
+
+                        CONHEÇA NOSSO MÉTODO
+                        <span>→</span>
+
+                    </a>
+
+                    <a href="transformacoes.html"
+                       class="btn-secundario">
+
+                        VER TRANSFORMAÇÕES
+
+                    </a>
+
+                </div>
+
+                <div class="hero-detalhe">
+
+                    <span></span>
+
+                    RESULTADOS CONSTRUÍDOS COM DISCIPLINA
+
+                </div>
+
+            </div>
+
+            <div class="hero-imagem">
+
+                <img src="imagens/papai muito massa.jpeg"
+                     alt="Carlos Franco, treinador do Franco Studio Fitness">
+
+                <div class="imagem-legenda">
+
+                    <span>EXCELÊNCIA EM TREINAMENTO</span>
+
+                    <strong>
+                        SEU RESULTADO É NOSSA MISSÃO.
+                    </strong>
+
+                </div>
+
+            </div>
+
+            <div class="hero-numero">FF</div>
+
+        </section>
+
+
+        <!-- NÚMEROS -->
+
+        <section class="numeros">
+
+            <div class="numero-item">
+
+                <h2>+500</h2>
+                <p>ALUNOS ATENDIDOS</p>
+
+            </div>
+
+            <div class="numero-item">
+
+                <h2>+25</h2>
+                <p>ANOS DE EXPERIÊNCIA</p>
+
+            </div>
+
+            <div class="numero-item">
+
+                <h2>100%</h2>
+                <p>COMPROMISSO COM SUA EVOLUÇÃO</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- TRANSFORMAÇÕES -->
+
+        <section class="transformacoes">
+
+            <div class="secao-topo">
+
+                <div>
+
+                    <span class="subtitulo">
+                        RESULTADOS REAIS
+                    </span>
+
+                    <h2>
+                        HISTÓRIAS DE
+                        <span>TRANSFORMAÇÃO.</span>
+                    </h2>
+
+                </div>
+
+                <a href="transformacoes.html" class="link-ver">
+
+                    VER TODAS AS TRANSFORMAÇÕES →
+
+                </a>
+
+            </div>
+
+
+            <div class="transformacoes-container">
+
+                <!-- CARD 01 -->
+
+                <article class="card">
+
+                    <img src="imagens/trans01.jpeg"
+                         alt="Transformação física de Leandro">
+
+                    <div class="card-conteudo">
+
+                        <span class="card-numero">
+                            01 / TRANSFORMAÇÃO
+                        </span>
+
+                        <h3>
+                            Uma nova qualidade de vida.
+                        </h3>
+
+                        <p>
+                            Perdeu 38 kg e conquistou mais saúde,
+                            disposição e confiança.
+                        </p>
+
+                    </div>
+
+                    <a href="alunos/leandro.html">
+
+                        <div class="card-overlay">
+
+                            <span>CONHEÇA A HISTÓRIA DE</span>
+
+                            <h3>LEANDRO</h3>
+
+                        </div>
+
+                    </a>
+
+                </article>
+
+
+                <!-- CARD 02 -->
+
+                <article class="card">
+
+                    <img src="imagens/trans02.jpeg"
+                         alt="Transformação física de aluna">
+
+                    <div class="card-conteudo">
+
+                        <span class="card-numero">
+                            02 / SUPERAÇÃO
+                        </span>
+
+                        <h3>
+                            Uma nova versão de si mesma.
+                        </h3>
+
+                        <p>
+                            Dedicação e disciplina para alcançar
+                            objetivos e recuperar a confiança.
+                        </p>
+
+                    </div>
+
+                    <a href="alunos/Ozivan.html">
+
+                        <div class="card-overlay">
+
+                            <span>CONHEÇA A HISTÓRIA DE</span>
+
+                            <h3>OSIVAN</h3>
+
+                        </div>
+
+                    </a>
+
+                </article>
+
+
+                <!-- CARD 03 -->
+
+                <article class="card">
+
+                    <img src="imagens/trans03.jpeg"
+                         alt="Transformação física de aluno">
+
+                    <div class="card-conteudo">
+
+                        <span class="card-numero">
+                            03 / EVOLUÇÃO
+                        </span>
+
+                        <h3>
+                            Superando os próprios limites.
+                        </h3>
+
+                        <p>
+                            Uma jornada de esforço, constância
+                            e transformação.
+                        </p>
+
+                    </div>
+
+                    <a href="alunos/Brenda.html">
+
+                        <div class="card-overlay">
+
+                            <span>CONHEÇA A HISTÓRIA DE</span>
+
+                            <h3>BRENDA</h3>
+
+                        </div>
+
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- FILOSOFIA -->
+
+        <section class="filosofia">
+
+            <div class="filosofia-imagem">
+
+                <img src="imagens/Transformação Muscular_ Antes e Depois.png"
+                     alt="Exemplo de evolução física">
+
+            </div>
+
+            <div class="filosofia-conteudo">
+
+                <span class="subtitulo">
+
+                    MUITO ALÉM DA ESTÉTICA
+
+                </span>
+
+                <h2>
+                    NÃO É APENAS<br>
+                    SOBRE O CORPO.<br>
+                    É SOBRE <span>VOCÊ.</span>
+                </h2>
+
+                <p>
+                    A verdadeira transformação acontece quando
+                    você desenvolve hábitos, fortalece sua mente
+                    e aprende a não desistir dos seus objetivos.
+                </p>
+
+
+                <div class="valor">
+
+                    <span>01</span>
+
+                    <div>
+
+                        <h3>DISCIPLINA</h3>
+
+                        <p>
+                            Faça o que precisa ser feito,
+                            mesmo quando for difícil.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="valor">
+
+                    <span>02</span>
+
+                    <div>
+
+                        <h3>CONSTÂNCIA</h3>
+
+                        <p>
+                            Pequenas evoluções diárias
+                            constroem grandes resultados.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="valor">
+
+                    <span>03</span>
+
+                    <div>
+
+                        <h3>FOCO</h3>
+
+                        <p>
+                            Tenha clareza sobre seus objetivos
+                            e trabalhe por eles.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="valor">
+
+                    <span>04</span>
+
+                    <div>
+
+                        <h3>SUPERAÇÃO</h3>
+
+                        <p>
+                            Descubra que você é capaz
+                            de ir muito além.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SERVIÇOS -->
+
+        <section class="servicos">
+
+            <div class="servicos-intro">
+
+                <span class="subtitulo">
+                    O QUE PODEMOS FAZER POR VOCÊ?
+                </span>
+
+                <h2>
+                    SEU OBJETIVO.<br>
+                    <span>NOSSO COMPROMISSO.</span>
+                </h2>
+
+                <p>
+                    Um acompanhamento pensado para respeitar
+                    sua individualidade e ajudar você a evoluir.
+                </p>
+
+            </div>
+
+
+            <div class="servicos-container">
+
+                <article class="servico-card">
+
+                    <span class="numero">01</span>
+
+                    <div class="servico-icon">✦</div>
+
+                    <h3>EMAGRECIMENTO</h3>
+
+                    <p>
+                        Treinamentos personalizados para melhorar
+                        seu condicionamento e conquistar uma vida
+                        mais saudável.
+                    </p>
+
+                    <a href="fundamentos.html">
+                        SAIBA MAIS →
+                    </a>
+
+                </article>
+
+
+                <article class="servico-card">
+
+                    <span class="numero">02</span>
+
+                    <div class="servico-icon">✦</div>
+
+                    <h3>HIPERTROFIA</h3>
+
+                    <p>
+                        Desenvolva sua massa muscular, aumente
+                        sua força e alcance seus objetivos físicos.
+                    </p>
+
+                    <a href="fundamentos.html">
+                        SAIBA MAIS →
+                    </a>
+
+                </article>
+
+
+                <article class="servico-card">
+
+                    <span class="numero">03</span>
+
+                    <div class="servico-icon">✦</div>
+
+                    <h3>ORIENTAÇÃO NUTRICIONAL</h3>
+
+                    <p>
+                        Orientações alinhadas aos seus objetivos,
+                        com acompanhamento de profissional habilitado.
+                    </p>
+
+                    <a href="fundamentos.html">
+                        SAIBA MAIS →
+                    </a>
+
+                </article>
+
+
+                <article class="servico-card">
+
+                    <span class="numero">04</span>
+
+                    <div class="servico-icon">✦</div>
+
+                    <h3>QUALIDADE DE VIDA</h3>
+
+                    <p>
+                        Mais disposição, saúde e bem-estar
+                        para transformar sua rotina.
+                    </p>
+
+                    <a href="fundamentos.html">
+                        SAIBA MAIS →
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- CHAMADA FINAL -->
+
+        <section class="chamada">
+
+            <span class="subtitulo">
+
+                CHEGOU A SUA HORA
+
+            </span>
+
+            <h2>
+                ATÉ QUANDO VOCÊ<br>
+                VAI ADIAR SUA <span>EVOLUÇÃO?</span>
+            </h2>
+
+            <p>
+                O primeiro passo pode mudar toda a sua história.
+                Comece hoje.
+            </p>
+
+            <a href="https://wa.me/558898437358"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn-principal">
+
+                QUERO COMEÇAR AGORA →
+
+            </a>
+
+        </section>
+
     </main>
-    <section class="transformacoes">
 
-    <div class="card">
-        <img src="imagens/trans01.jpeg" alt="Transformação do aluno">
 
-        <div class="card-conteudo">
-            <h2>Transformação de Leandro</h2>
-            <p>
-                Perdeu 38 kg e conquistou uma nova qualidade de vida
-                com acompanhamento profissional.
-            </p>
+    <!-- RODAPÉ -->
+
+    <footer class="rodape">
+
+        <div class="rodape-logo">
+
+            <img src="imagens/Logo fitness FF dourado e branco.png"
+                 alt="Franco Studio Fitness">
+
         </div>
-    </div>
 
-    <div class="card">
-        <img src="imagens/trans02.jpeg" alt="Transformação da aluna">
 
-        <div class="card-conteudo">
-            <h2>Uma nova versão de si mesmo</h2>
-            <p>
-                Conquistou seus objetivos e recuperou sua confiança
-                através de dedicação e disciplina.
-            </p>
+        <div class="redes">
+
+            <a href="https://www.instagram.com/cf_treinador/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <img src="https://img.icons8.com/ios/50/instagram-new--v1.png"
+                     alt="Instagram">
+
+            </a>
+
+            <a href="https://wa.me/558898437358"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <img src="https://img.icons8.com/ios/50/whatsapp--v1.png"
+                     alt="WhatsApp">
+
+            </a>
+
+            <a href="">
+
+                <img src="https://img.icons8.com/ios/50/facebook-new.png"
+                     alt="Facebook">
+
+            </a>
+
         </div>
-    </div>
 
-    <div class="card">
-        <img src="imagens/trans03.jpeg" alt="Transformação do aluno">
 
-        <div class="card-conteudo">
-            <h2>Superando limites</h2>
-            <p>
-                Uma jornada de esforço, consistência e
-                transformação física.
-            </p>
-        </div>
-    </div>
+        <nav class="rodape-links">
 
-</section>
-<section class="central">
-    <h1 class="oque">Quais valores você vai aprender</h1>
-        <div class="frases">
-    <h2 class="fra">Disciplina</h2>
-    <p>Transforme seus objetivos em compromissos <br> e desenvolva hábitos que impulsionam sua evolução.</p>
+            <a href="index.html">página inicial</a>
 
-    <h2 class="fra">Constância</h2>
-    <p>Os grandes resultados são construídos diariamente. <br> Mantenha o ritmo e evolua um passo de cada vez.</p>
+            <a href="pai.html">Quem é Carlos Franco</a>
 
-    <h2 class="fra">Foco</h2>
-    <p>Mantenha sua atenção no que realmente importa <br> e supere cada desafio em busca da sua melhor versão.</p>
+            <a href="transformacoes.html">Transformações</a>
 
-    <h2 class="fra">Metas</h2>
-    <p>Estabeleça objetivos claros, acompanhe <br> seu progresso e transforme cada conquista em uma nova motivação.</p>
-</section>
-<div>
-    <img class="reveal" src="imagens/Transformação Muscular_ Antes e Depois.png" alt="">
-</div>
-        
-    </div>
-    <section class="servicos">
-    <div class="servicos-intro">
-        <h1>Nossos Serviços</h1>
+            <a href="perguntas.html">perguntas frequentes</a>
+
+        </nav>
+
         <p>
-            Treinamento personalizado para alcançar
-            seus objetivos e construir sua melhor versão.
+            © 2026 Franco Studio Fitness.
+            Todos os direitos reservados.
         </p>
-    </div>
 
-    <div class="servicos-container">
-
-        <div class="servico-card">
-            <span class="numero">01</span>
-            <h2>Emagrecimento</h2>
-            <h3>Transforme seu corpo e sua saúde.</h3>
-            <p>
-                Alcance seus objetivos com treinos
-                personalizados, desenvolvidos para
-                melhorar seu condicionamento e
-                promover hábitos mais saudáveis.
-            </p>
-        </div>
-
-        <div class="servico-card">
-            <span class="numero">02</span>
-            <h2>Hipertrofia</h2>
-            <h3>Construa sua melhor versão.</h3>
-            <p>
-                Desenvolva sua massa muscular,
-                aumente sua força e conquiste
-                o físico que deseja com um
-                treinamento estruturado.
-            </p>
-        </div>
-
-        <div class="servico-card">
-            <span class="numero">03</span>
-            <h2>Acompanhamento nutricional</h2>
-            <h3>Alimentação inteligente, resultados melhores.</h3>
-            <p>
-                Orientações nutricionais alinhadas
-                à sua rotina e aos seus objetivos.
-            </p>
-        </div>
-
-        <div class="servico-card">
-            <span class="numero">04</span>
-            <h2>Qualidade de vida</h2>
-            <h3>Movimente-se hoje, viva melhor amanhã.</h3>
-            <p>
-                Mais disposição, saúde e bem-estar
-                para transformar sua rotina.
-            </p>
-        </div>
-
-    </div>
-    
-</section>
-<div class="espera">
-            <h1>O QUE VOCÊ ESTÁ ESPERANDO?</h1>
     </footer>
-    <footer class="real">
-                <div class="image">
-            <a  href="https://www.instagram.com/cf_treinador/" target="_blank"><img width="50" height="50" src="https://img.icons8.com/ios/50/instagram-new--v1.png" alt="instagram-new--v1"/></a>
-            <a href="https://wa.me/558898437358" target="_blank"><img width="50" height="50" src="https://img.icons8.com/ios/50/whatsapp--v1.png" alt="whatsapp--v1"/></a>
-            <a href=""><img width="50" height="50" src="https://img.icons8.com/ios/50/facebook-new.png" alt="facebook-new"/></a>
-        </div>
-        <p>© 2026 Franco Studio Fitness. Todos os direitos reservados.</p>
-        <div class="c">
-            <a class="c" href="página.html">página inicial</a>
-            <a class="c" href="pai.html">Quem é Carlos Franco</a>
-            <a class="c" href="transformacoes.html">Transformações</a>
-            <a class="c" href="perguntas.html">perguntas frequentes</a>
-            
-        </div>
-        
-    </footer>
-    <script src="script.js"></script>
+    <script>
+    const foto = document.querySelector(".filosofia-imagem img");
+
+    function animarFoto() {
+        const posicao = foto.getBoundingClientRect().top;
+        const alturaTela = window.innerHeight;
+
+        if (posicao < alturaTela * 0.85) {
+            foto.classList.add("ativa");
+        } else {
+            foto.classList.remove("ativa");
+        }
+    }
+
+    window.addEventListener("scroll", animarFoto);
+    window.addEventListener("load", animarFoto);
+</script>
 </body>
-
 </html>
